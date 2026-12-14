@@ -1,9 +1,9 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.6.0+cpu
+torch>=2.7,<3
 streamlit>=1.45,<2
 pypdf>=5.4,<7
 sentence-transformers>=4.1,<6
 transformers>=4.51,<5
 faiss-cpu>=1.10,<2
-numpy>=1.26,<3
+numpy>=1.26,<2
 groq>=0.25,<2
